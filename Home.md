@@ -1,5 +1,5 @@
 Welcome to the tl1_tp3_2023-AngelMatiasA wiki!
-#punto 6
+ # punto 6
 ## ¿Que es una wiki? 
 Es un documento web que tiene la posibilidad de ser cargado y editado por diferentes usuarios en tiempo simultaneo. 
 ## ¿Para que suele usarse?
